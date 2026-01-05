@@ -10,3 +10,5 @@ Ich baue Erze ab
 Ich verarbeite sie
 Ich upgrade mein Werkzeug
 Ich komme schneller / tiefer / effizienter zurück
+
+[[Einstieg]]
