@@ -10,4 +10,4 @@ Startitem:
 2. * "Bring die Steine zum Blacksmith"
 3. * "Schmiede deine erste Pickaxe" _(Stone Pickaxe)_ **5 DMG**
 
-## LEVELUP 0 > 1
+**LEVELUP 0 > 1**
