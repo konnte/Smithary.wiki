@@ -1,4 +1,3 @@
-# Forge _(Station)_
 
 **The Forge** ist ein NPC in der nähe der Mine und dem Spahn, es ist dort möglich neue Rezepte freizuschalten oder die Geschwindigkeit des Forge zu verbessern.
 
