@@ -1,4 +1,4 @@
-# Pickaxe
+
 
 Pickaxe's sind überwiegend für den Abbau von Erzen oder _sonstiges_ gedacht, allerdings ist es möglich Pickaxe's auch Passiv für ein arbeiten zu lassen via [[Vault]].
 
