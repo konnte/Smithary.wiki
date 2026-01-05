@@ -3,12 +3,11 @@
 
 Spawn → direkter Teleport in die Mine
 Startitem:
-* ❌ Keine Holztools
-* ✅ Rostige Spitzhacke
+* Broken Pickaxe _(3 DMG)_  [[Pickaxe]]
 
-Erste Erzader sichtbar
-Erste Verarbeitung dauert 5 Sekunden
-Erstes Upgrade ist sofort erreichbar
+**Tutorial**
+1. * "**Baue 3 Steine ab**" _(Start Pickaxe geht danach Kaputt)_
+2. * "Bring die Steine zum Blacksmith"
+3. * "Schmiede deine erste Pickaxe" _(Stone Pickaxe)_ **5 DMG**
 
-👉 Spieler merkt:
-„Oh, das geht schnell… noch eine Runde.“
+## LEVELUP 0 > 1
