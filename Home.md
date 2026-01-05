@@ -1,1 +1,1 @@
-Welcome to the Smithary wiki!
+Smithary Konzept
