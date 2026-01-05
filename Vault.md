@@ -7,7 +7,7 @@ Der **Vault** ermöglicht den Spielern **Coins und XP** Passiv zu erfarmen, hier
 Man startet anfangs mit **einem Slot** kann diese aber im laufe des Spiel's mit Coins **Upgraden** oder mit **Echtgeld** erwerben.
 
 ### Slot Preise
-1. Free _(Ab Level x)_
+1. Free _(Ab Level 10)_
 2. $5.000
 3. $50.000
 4. _Echtgeld_
