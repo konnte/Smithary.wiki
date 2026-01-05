@@ -1,6 +1,6 @@
 # Passives Einkommen
 
-Der **Vault** ermöglicht den Spielern **Coins und XP** Passiv zu erfarmen, hierfür sind Items im Vault notwendig die jenach **Worth** mehr generieren. Der Vault arbeitet **immer** jedoch ist zu beachten, dass der Vault nur **25%** der eigentlichen Rewards generiert wenn der Spieler **offline** ist.
+Der **Vault** ermöglicht den Spielern **Coins und XP** Passiv zu erfarmen, hierfür sind [[Pickaxe]] im Vault notwendig die jenach **Worth** mehr generieren. Der Vault arbeitet **immer** jedoch ist zu beachten, dass der Vault nur **25%** der eigentlichen Rewards generiert wenn der Spieler **offline** ist.
 
 <img width="236" height="56" alt="image" src="https://github.com/user-attachments/assets/65bea10a-6772-4290-b117-83c102b9cdac" />
 
