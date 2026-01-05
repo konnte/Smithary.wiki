@@ -11,7 +11,7 @@
 
 
 ### Early Game
-**Rusty Pickaxe** _(Stone Pickaxe)_
+**Rusty Pickaxe** _(Copper Pickaxe)_
 > Worth: 10$ <br>
 > DMG: 5 <br>
 > Recipe: 3 Stone <br>
